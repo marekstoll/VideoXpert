@@ -41,10 +41,6 @@
       if (!button) return;
       updateThumbnail(box, button);
       button.setAttribute("aria-label", "Přehrát video: " + box.dataset.videoTitle);
-      button.querySelector(".vx-video-action").textContent = "Přehrát video";
-      button.querySelector(".vx-video-notice").textContent = permitted ?
-        "Přehrávač YouTube se načte po kliknutí. Povolení lze odvolat v nastavení cookies." :
-        "Kliknutím povolíte přehrávač YouTube, předání IP adresy Googlu a použití jeho úložiště. Analytiku tím nepovolujete.";
     });
   }
   function armExpiry() {
